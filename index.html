@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Documento: Pagina principal: hero, productos destacados, origen, contacto y carrito. -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Risco</title>
+
+  <link rel="stylesheet" href="styles.css?v=20260525-docs" />
+  <link rel="stylesheet" href="responsive.css?v=20260526-1">
+</head>
+
+<body class="home-body">
+  <!-- Encabezado fijo con navegacion principal y acceso al carrito. -->
+  <header class="header">
+    <div class="logo"><img src="images/logo-horizontal.svg" alt="Cafe Risco"></div>
+
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="sobre-nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+
+      <button class="cart-btn" type="button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M6 16.5C6.41421 16.5 6.75 16.1642 6.75 15.75C6.75 15.3358 6.41421 15 6 15C5.58579 15 5.25 15.3358 5.25 15.75C5.25 16.1642 5.58579 16.5 6 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.25 16.5C14.6642 16.5 15 16.1642 15 15.75C15 15.3358 14.6642 15 14.25 15C13.8358 15 13.5 15.3358 13.5 15.75C13.5 16.1642 13.8358 16.5 14.25 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1.53748 1.53751H3.03748L5.03248 10.8525C5.10566 11.1937 5.29548 11.4986 5.56926 11.7149C5.84304 11.9312 6.18366 12.0453 6.53248 12.0375H13.8675C14.2089 12.037 14.5398 11.92 14.8057 11.7059C15.0717 11.4918 15.2566 11.1934 15.33 10.86L16.5675 5.28751H3.83998" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Carrito (0)
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero principal: presenta la marca y dirige hacia productos o historia. -->
+    <section id="inicio" class="hero" data-home-hero>
+      <div class="hero-content">
+        <h1>Café Artesanal de Origen</h1>
+
+        <p>
+          Somos Café Risco, una familia caficultora que produce café de origen
+          a 1850 msnm, con prácticas sostenibles y procesos artesanales.
+          Nuestro compromiso es ofrecerte una experiencia auténtica en cada taza,
+          cuidando la tierra y apoyando nuestra comunidad.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="productos.html" class="btn primary">Explorar Productos</a>
+          <a href="sobre-nosotros.html" class="btn secondary">Nuestra Historia</a>
+        </div>
+      </div>
+    </section>
+    <!-- Vista resumida de productos destacados en la pagina de inicio. -->
+    <section id="productos" class="products-section">
+      <h2>Nuestros Cafés</h2>
+
+      <p class="section-text">
+        Café de origen, calidad artesanal y sabor auténtico. Cada producto está
+        pensado para brindarte una experiencia única en cada taza.
+      </p>
+
+      <div class="products-grid">
+        <article class="product-card" data-home-featured-card="featured1">
+          <div class="product-image">
+            <img src="images/cafe-caturra.jpg" alt="Café Caturra" data-home-product-image="product1" />
+            <span class="badge">500g</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Café Caturra</h3>
+            <p class="type">Grano / Molido</p>
+            <p>
+              Perfil suave y balanceado con notas dulces y acidez ligera.
+              Ideal para quienes buscan un café armonioso y fácil de disfrutar.
+            </p>
+
+            <div class="product-footer">
+              <span class="price">$30.000</span>
+              <button type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M6 16.5C6.41421 16.5 6.75 16.1642 6.75 15.75C6.75 15.3358 6.41421 15 6 15C5.58579 15 5.25 15.3358 5.25 15.75C5.25 16.1642 5.58579 16.5 6 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M14.25 16.5C14.6642 16.5 15 16.1642 15 15.75C15 15.3358 14.6642 15 14.25 15C13.8358 15 13.5 15.3358 13.5 15.75C13.5 16.1642 13.8358 16.5 14.25 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1.53748 1.53751H3.03748L5.03248 10.8525C5.10566 11.1937 5.29548 11.4986 5.56926 11.7149C5.84304 11.9312 6.18366 12.0453 6.53248 12.0375H13.8675C14.2089 12.037 14.5398 11.92 14.8057 11.7059C15.0717 11.4918 15.2566 11.1934 15.33 10.86L16.5675 5.28751H3.83998" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-home-featured-card="featured2">
+          <div class="product-image">
+            <img src="images/cafe-borbon.jpg" alt="Café Borbón Rosado" data-home-product-image="product2" />
+            <span class="badge">500g</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Café Borbón Rosado</h3>
+            <p class="type">Grano / Molido</p>
+            <p>
+              Café especial con notas florales y frutales, de aroma intenso
+              y sabor delicado. Una experiencia única para paladares exigentes.
+            </p>
+
+            <div class="product-footer">
+              <span class="price">$40.000</span>
+              <button type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M6 16.5C6.41421 16.5 6.75 16.1642 6.75 15.75C6.75 15.3358 6.41421 15 6 15C5.58579 15 5.25 15.3358 5.25 15.75C5.25 16.1642 5.58579 16.5 6 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M14.25 16.5C14.6642 16.5 15 16.1642 15 15.75C15 15.3358 14.6642 15 14.25 15C13.8358 15 13.5 15.3358 13.5 15.75C13.5 16.1642 13.8358 16.5 14.25 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1.53748 1.53751H3.03748L5.03248 10.8525C5.10566 11.1937 5.29548 11.4986 5.56926 11.7149C5.84304 11.9312 6.18366 12.0453 6.53248 12.0375H13.8675C14.2089 12.037 14.5398 11.92 14.8057 11.7059C15.0717 11.4918 15.2566 11.1934 15.33 10.86L16.5675 5.28751H3.83998" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-home-featured-card="featured3">
+          <div class="product-image">
+            <img src="images/cafe-castillo.jpg" alt="Café Castillo" data-home-product-image="product3" />
+            <span class="badge">500g</span>
+          </div>
+
+          <div class="product-info">
+            <h3>Café Castillo</h3>
+            <p class="type">Grano / Molido</p>
+            <p>
+              Cuerpo medio-alto con un sabor más intenso y tostado.
+              Perfecto para quienes prefieren un café fuerte y con carácter.
+            </p>
+
+            <div class="product-footer">
+              <span class="price">$25.000</span>
+              <button type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M6 16.5C6.41421 16.5 6.75 16.1642 6.75 15.75C6.75 15.3358 6.41421 15 6 15C5.58579 15 5.25 15.3358 5.25 15.75C5.25 16.1642 5.58579 16.5 6 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M14.25 16.5C14.6642 16.5 15 16.1642 15 15.75C15 15.3358 14.6642 15 14.25 15C13.8358 15 13.5 15.3358 13.5 15.75C13.5 16.1642 13.8358 16.5 14.25 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1.53748 1.53751H3.03748L5.03248 10.8525C5.10566 11.1937 5.29548 11.4986 5.56926 11.7149C5.84304 11.9312 6.18366 12.0453 6.53248 12.0375H13.8675C14.2089 12.037 14.5398 11.92 14.8057 11.7059C15.0717 11.4918 15.2566 11.1934 15.33 10.86L16.5675 5.28751H3.83998" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a href="productos.html" class="more-btn">Ver mas...</a>
+    </section>
+    <!-- Seccion de origen: explica procedencia, finca y proceso del cafe. -->
+    <section id="nosotros" class="about-section">
+      <h2>Sobre Nosotros</h2>
+
+      <p class="section-text">
+        Café Risco nace en Baraya, Huila, a partir de una tradición cafetera familiar de dos
+        generaciones. Desde el campo, aprendimos que el café no solo se cultiva, se vive
+      </p>
+
+      <div class="about-content">
+        <div class="origin-card">
+          <div class="origin-heading">
+            <img src="images/icon-montana.png" alt="Icono de montaña">
+            <h3>NUESTRO ORIGEN</h3>
+          </div>
+
+          <p>
+            Nuestro cafe se cultiva en la finca El Futuro, vereda Totumito de Baraya, Huila,
+            a 1850 msnm, en un entorno privilegiado que nos permite obtener granos de alta
+            calidad, con aromas y sabores unicos.
+          </p>
+
+          <ul class="origin-details">
+            <li>
+              <img src="images/icon-finca.png" alt="Icono de finca">
+              <strong>Finca:</strong>
+              <span>El Futuro, V. Totumito, Baraya-H</span>
+            </li>
+
+            <li>
+              <img src="images/icon-altura.png" alt="Icono de altura">
+              <strong>Altura:</strong>
+              <span>1850 msnm</span>
+            </li>
+
+            <li>
+              <img src="images/icon-proceso.png" alt="Icono de proceso">
+              <strong>Proceso:</strong>
+              <span>Lavado, Natural, Honey y Blend</span>
+            </li>
+
+            <li>
+              <img src="images/icon-variedades.png" alt="Icono de variedades">
+              <strong>Variedades:</strong>
+              <span>Caturra, Borbon Rosado, Castillo, Caturra Chirroso, Tabi, Geisha, Caatilo 2.0</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-image">
+          <img src="images/cafe-origen.jpg" alt="Café de origen colombiano">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque de contacto con datos, redes y formulario conectado a WhatsApp. -->
+    <section id="contacto" class="contact-section">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2>Contáctanos</h2>
+
+          <p class="contact-text">
+            ¿Preguntas sobre nuestros cafés? ¿Interesado en pedidos mayoristas?
+            Estamos aquí para ayudarte.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <img src="images/icon-email.svg" alt="Email">
+              </div>
+              <div>
+                <span>Email</span>
+                <strong>Caferiscohuila@gmail.com</strong>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <img src="images/icon-telefono.svg" alt="Teléfono">
+              </div>
+              <div>
+                <span>Teléfono</span>
+                <strong>+57 3106674021</strong>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <img src="images/icon-ubicacion.svg" alt="Dirección">
+              </div>
+              <div>
+                <span>Dirección</span>
+                <strong>Baraya-Huila</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-icons">
+            <a href="https://www.instagram.com/caferiscohuila/" target="_blank" rel="noopener" aria-label="Instagram">
+              <img src="images/icon-instagram.svg" alt="">
+            </a>
+            <a href="https://www.facebook.com/share/1EVUBYJuHh/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+              <img src="images/icon-facebook.svg" alt="">
+            </a>
+            <a href="https://wa.me/573106674021?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Caf%C3%A9%20Risco" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <img src="images/icon-whatsapp.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="whatsappContactForm">
+          <h3>Envíanos un Mensaje</h3>
+
+          <label for="name">Nombre</label>
+          <input type="text" id="name" placeholder="Tu nombre" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="tu@email.com" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" placeholder="Tu mensaje..." required></textarea>
+
+          <button type="submit">Enviar Mensaje</button>
+          <p class="secure-text">🔒 Tu informacion esta segura con nosotros</p>
+        </form>
+      </div>
+
+      <div class="contact-footer-line"></div>
+
+      <footer class="footer">
+        <p>© Este proyecto fue desarrollado por TecnoParque Nodo Neiva - SENA - CIES Regional Huila</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Fondo oscuro que acompana el carrito lateral cuando esta abierto. -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- Carrito lateral reutilizado por script.js para mostrar productos y totales. -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h2>Tu Carrito</h2>
+
+      <button class="cart-close" id="cartClose" type="button" aria-label="Cerrar carrito">
+        ×
+      </button>
+    </div>
+
+    <div class="cart-empty">
+      <svg xmlns="http://www.w3.org/2000/svg" width="132" height="119" viewBox="0 0 132 119" fill="none">
+        <path d="M16.5 99.1666C16.5 104.621 21.45 109.083 27.5 109.083H104.5C110.55 109.083 115.5 104.621 115.5 99.1666V34.7083C115.5 33.915 115.225 33.1712 114.895 32.5266C114.565 31.882 105.435 15.4204 105.435 15.4204C104.524 13.7682 103.12 12.3778 101.381 11.4055C99.642 10.4332 97.6365 9.9176 95.59 9.91663H36.41C32.23 9.91663 28.435 11.9991 26.565 15.4204L17.105 32.5266C16.72 33.2208 16.5 33.9645 16.5 34.7579V99.2162V99.1666ZM27.5 99.1666V39.6666H104.5V99.1666H27.5ZM95.59 19.8333L101.09 29.75H30.91L36.41 19.8333H95.59Z" fill="#11301E" fill-opacity="0.5"/>
+        <path d="M66 64.4584C56.925 64.4584 49.5 57.7646 49.5 49.5834H38.5C38.5 63.2684 50.82 74.375 66 74.375C81.18 74.375 93.5 63.2684 93.5 49.5834H82.5C82.5 57.7646 75.075 64.4584 66 64.4584Z" fill="#11301E" fill-opacity="0.5"/>
+      </svg>
+
+      <h3>Tu carrito está vacío</h3>
+      <p>Agrega algunos productos para comenzar</p>
+
+      <button class="continue-shopping" id="continueShopping" type="button">
+        Ver Productos
+      </button>
+    </div>
+
+    <div class="cart-content" id="cartContent">
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal:</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+
+        <div>
+          <span>Envio:</span>
+          <strong>Gratis</strong>
+        </div>
+      </div>
+
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+
+      <button class="checkout-btn" type="button">Proceder al pago</button>
+
+      <button class="continue-shopping outline" id="continueShoppingFull" type="button">
+        Continuar comprando
+      </button>
+    </div>
+  </aside>
+
+  <!-- Boton flotante para iniciar una conversacion rapida por WhatsApp. -->
+  <a
+    href="https://wa.me/573106674021?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Caf%C3%A9%20Risco"
+    class="whatsapp-floating"
+    target="_blank"
+    aria-label="Escríbenos por WhatsApp"
+  >
+    <img src="images/icon-whatsapp.svg" alt="">
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>

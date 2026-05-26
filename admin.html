@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Documento: Panel administrativo local: login, catalogo, hero y destacados del inicio. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrativo - Café Risco</title>
+  <link rel="stylesheet" href="styles.css?v=20260525-docs">
+  <link rel="stylesheet" href="responsive.css?v=20260526-1">
+</head>
+<body>
+  <!-- Encabezado de navegacion del panel administrativo. -->
+  <header class="header">
+    <div class="logo"><img src="images/logo-horizontal.svg" alt="Cafe Risco"></div>
+
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="sobre-nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal del area administrativa. -->
+  <main class="admin-page">
+    <!-- Pantalla de acceso: solicita usuario y clave antes de mostrar el panel. -->
+    <section class="admin-login" id="adminLogin">
+      <form class="admin-login-card" id="adminLoginForm">
+        <h1>Acceso Administrativo</h1>
+        <p>Ingresa tus credenciales para gestionar el catalogo.</p>
+
+        <label for="adminUser">Usuario</label>
+        <input type="text" id="adminUser" autocomplete="username" required>
+
+        <label for="adminPassword">Clave</label>
+        <input type="password" id="adminPassword" autocomplete="current-password" required>
+
+        <button type="submit">Ingresar</button>
+        <p class="admin-login-error" id="adminLoginError"></p>
+      </form>
+    </section>
+
+    <!-- Panel protegido: permanece oculto hasta que el usuario inicia sesion correctamente. -->
+    <section class="admin-panel" id="adminPanel" hidden>
+      <div class="admin-heading">
+        <div>
+          <h1>Panel Administrativo de Productos</h1>
+          <p>Gestiona los productos que aparecen en el catalogo de Cafe Risco.</p>
+        </div>
+
+        <button type="button" class="admin-logout" id="adminLogout">Cerrar sesion</button>
+      </div>
+
+      <!-- Layout del administrador: formulario de producto y listado de productos guardados. -->
+      <section class="admin-layout">
+      <!-- Formulario usado para crear productos nuevos o editar productos existentes. -->
+      <form class="admin-form" id="adminProductForm">
+        <input type="hidden" id="productId">
+
+        <h2>Producto</h2>
+
+        <label for="productName">Nombre</label>
+        <input type="text" id="productName" placeholder="Ej: Café Caturra" required>
+
+        <div class="admin-form-row">
+          <div>
+            <label for="productBadge">Presentacion</label>
+            <input type="text" id="productBadge" placeholder="Ej: 500g" required>
+          </div>
+
+          <div>
+            <label for="productPrice">Precio</label>
+            <input type="number" id="productPrice" min="0" step="1000" placeholder="Ej: 30000" required>
+          </div>
+        </div>
+
+        <label for="productType">Tipo</label>
+        <input type="text" id="productType" value="Grano / Molido" required>
+
+        <label for="productImage">Ruta de imagen</label>
+        <input type="text" id="productImage" placeholder="images/cafe-caturra.jpg" required>
+        <label class="admin-upload-button" for="productImageFile">Seleccionar imagen</label>
+        <input class="admin-file-input" type="file" id="productImageFile" accept="image/*">
+
+        <label for="productDescription">Descripcion</label>
+        <textarea id="productDescription" rows="5" placeholder="Descripcion del producto" required></textarea>
+
+        <label class="admin-check">
+          <input type="checkbox" id="productActive" checked>
+          Mostrar en el catalogo
+        </label>
+
+        <div class="admin-form-actions">
+          <button type="submit">Guardar producto</button>
+          <button type="button" id="cancelEdit" hidden>Cancelar</button>
+        </div>
+
+        <p class="admin-status" id="adminStatus"></p>
+      </form>
+
+      <!-- Lista dinamica generada desde admin.js con acciones de editar, ocultar y eliminar. -->
+      <div class="admin-list-panel">
+        <div class="admin-list-header">
+          <h2>Productos guardados</h2>
+          <button type="button" id="resetProducts">Restaurar iniciales</button>
+        </div>
+
+        <div class="admin-products-list" id="adminProductsList"></div>
+      </div>
+      </section>
+
+      <!-- Seccion independiente para administrar contenido visible en la pagina de inicio. -->
+      <section class="admin-section admin-home-content-section">
+        <div class="admin-section-heading">
+          <div>
+            <h2>Inicio</h2>
+            <p>Administra la imagen principal y los productos destacados de la seccion Nuestros Cafes.</p>
+          </div>
+        </div>
+
+        <section class="admin-form admin-hero-form">
+          <div class="admin-list-header">
+            <h3>Imagen principal del hero</h3>
+            <button type="button" id="resetHeroImage">Restaurar hero</button>
+          </div>
+
+          <form id="heroImageForm">
+            <label for="heroImagePath">Ruta de imagen</label>
+            <input type="text" id="heroImagePath" placeholder="images/hero-cafe.jpg" required>
+            <label class="admin-upload-button" for="heroImageFile">Seleccionar imagen</label>
+            <input class="admin-file-input" type="file" id="heroImageFile" accept="image/*">
+
+            <div class="admin-form-actions">
+              <button type="submit">Guardar hero</button>
+            </div>
+
+            <p class="admin-status" id="heroImageStatus"></p>
+          </form>
+        </section>
+
+        <div class="admin-section-heading admin-featured-heading">
+          <div>
+            <h2>Productos destacados del inicio</h2>
+            <p>Edita los tres productos que aparecen en index.html dentro de Nuestros Cafes.</p>
+          </div>
+
+          <button type="button" id="resetFeaturedProducts">Restaurar destacados</button>
+        </div>
+
+        <div class="admin-layout">
+          <form class="admin-form" id="featuredProductForm">
+            <input type="hidden" id="featuredProductKey">
+
+            <h2>Producto destacado</h2>
+
+            <label for="featuredName">Nombre</label>
+            <input type="text" id="featuredName" placeholder="Ej: Café Caturra" required>
+
+            <div class="admin-form-row">
+              <div>
+                <label for="featuredBadge">Presentacion</label>
+                <input type="text" id="featuredBadge" placeholder="Ej: 500g" required>
+              </div>
+
+              <div>
+                <label for="featuredPrice">Precio</label>
+                <input type="number" id="featuredPrice" min="0" step="1000" placeholder="Ej: 30000" required>
+              </div>
+            </div>
+
+            <label for="featuredType">Tipo</label>
+            <input type="text" id="featuredType" value="Grano / Molido" required>
+
+            <label for="featuredImage">Ruta de imagen</label>
+            <input type="text" id="featuredImage" placeholder="images/cafe-caturra.jpg" required>
+            <label class="admin-upload-button" for="featuredImageFile">Seleccionar imagen</label>
+            <input class="admin-file-input" type="file" id="featuredImageFile" accept="image/*">
+
+            <label for="featuredDescription">Descripcion</label>
+            <textarea id="featuredDescription" rows="5" placeholder="Descripcion del producto" required></textarea>
+
+            <div class="admin-form-actions">
+              <button type="submit">Guardar destacado</button>
+              <button type="button" id="cancelFeaturedEdit" hidden>Cancelar</button>
+            </div>
+
+            <p class="admin-status" id="featuredStatus"></p>
+          </form>
+
+          <div class="admin-list-panel">
+            <div class="admin-list-header">
+              <h2>Destacados guardados</h2>
+            </div>
+
+            <div class="admin-products-list" id="featuredProductsList"></div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <!-- products-data.js aporta el catalogo inicial; admin.js maneja login y CRUD local. -->
+  <script src="products-data.js?v=20260525-productos-1"></script>
+  <script src="admin.js?v=20260525-productos-1"></script>
+</body>
+</html>

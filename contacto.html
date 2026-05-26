@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Documento: Pagina de contacto: formulario, datos, redes, acceso discreto a admin y carrito. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Café Risco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=20260525-docs">
+  <link rel="stylesheet" href="responsive.css?v=20260526-1">
+</head>
+
+<body class="contact-body">
+
+  <!-- Encabezado fijo con navegacion y boton del carrito. -->
+  <header class="header">
+    <div class="logo"><img src="images/logo-horizontal.svg" alt="Cafe Risco"></div>
+
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="sobre-nosotros.html">Nosotros</a>
+      <a href="contacto.html" class="active">Contacto</a>
+
+      <button class="cart-btn" type="button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M6 16.5C6.41421 16.5 6.75 16.1642 6.75 15.75C6.75 15.3358 6.41421 15 6 15C5.58579 15 5.25 15.3358 5.25 15.75C5.25 16.1642 5.58579 16.5 6 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.25 16.5C14.6642 16.5 15 16.1642 15 15.75C15 15.3358 14.6642 15 14.25 15C13.8358 15 13.5 15.3358 13.5 15.75C13.5 16.1642 13.8358 16.5 14.25 16.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M1.53748 1.53751H3.03748L5.03248 10.8525C5.10566 11.1937 5.29548 11.4986 5.56926 11.7149C5.84304 11.9312 6.18366 12.0453 6.53248 12.0375H13.8675C14.2089 12.037 14.5398 11.92 14.8057 11.7059C15.0717 11.4918 15.2566 11.1934 15.33 10.86L16.5675 5.28751H3.83998" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Carrito (0)
+      </button>
+    </nav>
+  </header>
+
+  <!-- Contenido principal de la pagina de contacto. -->
+  <main class="contact-page">
+
+    <!-- Titulo introductorio de la pagina de contacto. -->
+    <section class="contact-page-heading">
+      <div class="contact-title-row">
+        <img src="images/hoja.png" alt="Hoja de café">
+        <h2>CONTACTANOS</h2>
+      </div>
+
+      <h1>ESTAMOS PARA AYUDARTE</h1>
+
+      <p>
+        ¿Tienes preguntas, quieres hacer un pedido o conocer mas sobre nuestro cafe?<br>
+        Escribenos y con gusto te atenderemos.
+      </p>
+    </section>
+
+    <!-- Formulario, informacion de contacto e imagen de apoyo. -->
+    <section class="contact-page-content">
+      <form class="contact-page-form" id="whatsappContactForm">
+        <h3>Envíanos un Mensaje</h3>
+
+        <label for="name">Nombre</label>
+        <input type="text" id="name" placeholder="Tu nombre" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="tu@email.com" required>
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" placeholder="Tu mensaje..." required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+
+        <p class="secure-text">🔒 Tu informacion esta segura con nosotros</p>
+      </form>
+
+      <div class="contact-page-info">
+        <h3>Información de Contacto</h3>
+
+        <div class="contact-page-item">
+          <div class="contact-page-icon">
+            <img src="images/icon-ubicacion.svg" alt="">
+          </div>
+          <div>
+            <strong>Ubicacion</strong>
+            <p>Finca El Futuro, Vereda Totumito, Baraya-Huila</p>
+          </div>
+        </div>
+
+        <div class="contact-page-item">
+          <div class="contact-page-icon">
+            <img src="images/icon-whatsapp.svg" alt="">
+          </div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p>+57 3106674021</p>
+          </div>
+        </div>
+
+        <div class="contact-page-item">
+          <div class="contact-page-icon">
+            <img src="images/icon-email.svg" alt="">
+          </div>
+          <div>
+            <strong>Correo Electronico</strong>
+            <p>Caferiscohuila@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-page-item">
+          <div class="contact-page-icon">
+            <img src="images/icon-horario.svg" alt="">
+          </div>
+          <div>
+            <strong>Horario de atención</strong>
+            <p>Lunes a Sabado: 9:00 am - 6:00pm</p>
+            <p>Domingo: Cerrado</p>
+          </div>
+        </div>
+
+        <div class="contact-page-social">
+          <h4>Siguenos en nuestras redes</h4>
+
+          <div class="contact-page-socials">
+            <a href="https://www.instagram.com/caferiscohuila/" target="_blank" rel="noopener"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+            <a href="https://www.facebook.com/share/1EVUBYJuHh/?mibextid=wwXIfr"  target="_blank" rel="noopener"><img src="images/icon-facebook.svg" alt="Facebook"></a>
+            <a href="https://wa.me/573106674021?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Caf%C3%A9%20Risco" target="_blank" rel="noopener"><img src="images/icon-whatsapp.svg" alt="WhatsApp"></a>
+          </div>
+
+          <strong>@caferiscohuila</strong>
+        </div>
+      </div>
+
+      <div class="contact-page-image">
+        <img src="images/contacto-caficultor.jpg" alt="Caficultor Café Risco">
+      </div>
+    </section>
+
+    <!-- Mensaje de cierre para reforzar cercania y confianza. -->
+    <section class="contact-message-box">
+      <div class="message-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="87" height="77" viewBox="0 0 87 77" fill="none">
+          <path d="M17.575 61.175L0.375 76.375L63.4417 20.6417L17.575 61.175ZM17.575 61.175V30.775C17.575 13.9841 40.5083 0.375 83.5083 0.375C84.2686 0.375 84.9978 0.641904 85.5354 1.117C86.073 1.59209 86.375 2.23645 86.375 2.90833C86.375 40.9083 70.9753 61.175 51.975 61.175H17.575ZM60.575 40.9083H40.5083V23.175" stroke="#7B3306" stroke-width="0.75" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <div class="message-text">
+        <h3>Valoramos cada conexion</h3>
+        <p>
+          Tu mensaje nos permite seguir llevando cafe de calidad,
+          cultivado con amor y responsabilidad hasta tu taza.
+        </p>
+      </div>
+
+      <div class="message-divider"></div>
+
+      <div class="message-signature">
+        <p>De Nuestra tierra a tu taza</p>
+        <img src="images/hoja.png" alt="Hoja de café">
+      </div>
+    </section>
+  </main>
+
+  <!-- Fondo de superposicion que se muestra al abrir el carrito. -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- Carrito lateral compartido con las demas paginas del sitio. -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h2>Tu Carrito</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Cerrar carrito">×</button>
+    </div>
+
+    <div class="cart-empty" id="cartEmpty">
+      <svg xmlns="http://www.w3.org/2000/svg" width="132" height="119" viewBox="0 0 132 119" fill="none">
+        <path d="M16.5 99.1666C16.5 104.621 21.45 109.083 27.5 109.083H104.5C110.55 109.083 115.5 104.621 115.5 99.1666V34.7083C115.5 33.915 115.225 33.1712 114.895 32.5266C114.565 31.882 105.435 15.4204 105.435 15.4204C104.524 13.7682 103.12 12.3778 101.381 11.4055C99.642 10.4332 97.6365 9.9176 95.59 9.91663H36.41C32.23 9.91663 28.435 11.9991 26.565 15.4204L17.105 32.5266C16.72 33.2208 16.5 33.9645 16.5 34.7579V99.2162V99.1666ZM27.5 99.1666V39.6666H104.5V99.1666H27.5ZM95.59 19.8333L101.09 29.75H30.91L36.41 19.8333H95.59Z" fill="#11301E" fill-opacity="0.5"/>
+        <path d="M66 64.4584C56.925 64.4584 49.5 57.7646 49.5 49.5834H38.5C38.5 63.2684 50.82 74.375 66 74.375C81.18 74.375 93.5 63.2684 93.5 49.5834H82.5C82.5 57.7646 75.075 64.4584 66 64.4584Z" fill="#11301E" fill-opacity="0.5"/>
+      </svg>
+
+      <h3>Tu carrito está vacío</h3>
+      <p>Agrega algunos productos para comenzar</p>
+
+      <button class="continue-shopping" id="continueShopping" type="button">
+        Ver Productos
+      </button>
+    </div>
+
+    <div class="cart-content" id="cartContent">
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal:</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+
+        <div>
+          <span>Envio:</span>
+          <strong>Gratis</strong>
+        </div>
+      </div>
+
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+
+      <button class="checkout-btn" type="button">Proceder al pago</button>
+
+      <button class="continue-shopping outline" id="continueShoppingFull" type="button">
+        Continuar comprando
+      </button>
+    </div>
+  </aside>
+  <!-- Boton flotante para iniciar una conversacion rapida por WhatsApp. -->
+  <a
+    href="https://wa.me/573106674021?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Caf%C3%A9%20Risco"
+    class="whatsapp-floating"
+    target="_blank"
+    aria-label="Escríbenos por WhatsApp"
+  >
+    <img src="images/icon-whatsapp.svg" alt="">
+  </a>
+  <!-- Boton para ingresar al administador. -->
+  <a href="admin.html" class="admin-access-link">Admin</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
